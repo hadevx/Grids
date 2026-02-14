@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "khalaad-al-arabeh";
+  src: url("/khalaad-al-arabeh.ttf") format("truetype");
+}
+
+@theme {
+  --font-arabic: "khalaad-al-arabeh";
+}
+
+body {
+  background: #000;
+}
